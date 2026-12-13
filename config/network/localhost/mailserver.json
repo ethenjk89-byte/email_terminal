@@ -22,5 +22,33 @@
         "to": ["admin"],
         "title": "wtf are you kidding me?",
         "body": "Are you kidding me? Why don't you change your password?  The system is entirely compromised until you correct it.  You're the sysadmin, if you're this dumb the corporation is at risk."
+    },
+        {
+        "from": "admin",
+        "to": ["8A73B5", "user"],
+        "title": "Maintenance in all servers",
+        "body": "This message is for all divisions of the Bureau.  Starting today, the servers may suffer instability due to the latest maintenance measures.    - admin"
+    },
+
+    {
+        "from": "Mike",
+        "to": ["admin"],
+        "title": "wtf are you kidding me?",
+        "body": "Are you kidding me? Why don't you change your password?  The system is entirely compromised until you correct it.  You're the sysadmin, if you're this dumb the corporation is at risk."
+    },
+
+    {
+        "from": "主编",
+        "to": ["Frank"],
+        "title": "关于米娜的回忆",
+        "body": "距离米娜来上班以及很多年了，哦…我还一直当她是小姑娘…我们都很爱他，我也是…她是个非常坚强的女孩子，一个人就能带回来很多很多内部新闻，我很开心她能在这里过的愉快。"
+    },
+
+    {
+        "from": "神秘线人",
+        "to": ["Frank"],
+        "title": "嘿，老伙计",
+        "body": "嘿，老伙计，我的人要去一个到你那边，她可不是什么小记者，她很强，也很厉害，别怠慢她！"
     }
+
 ]
