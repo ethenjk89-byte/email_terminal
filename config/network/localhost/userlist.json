@@ -21,5 +21,10 @@
         "userId": "n",
         "password": "n",
         "userName": "debug"
+    },
+    {
+        "userId": "Frank",
+        "password": "news2024",
+        "userName": "弗兰克"
     }
 ]
