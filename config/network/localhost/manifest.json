@@ -1,8 +1,8 @@
 {
     "serverAddress": "localhost",
-    "serverName": "Node Y86 Intranet",
+    "serverName": "Node Y56 Intranet",
     "iconName": "Moon-icon.png",
-    "terminalID": "Y86",
+    "terminalID": "Y56",
     "defaultUser": {
         "userId": "user",
         "password": "",
